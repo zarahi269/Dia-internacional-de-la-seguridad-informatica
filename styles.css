@@ -1,0 +1,370 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.main-container {
+    display: flex; /* Esto hará que las secciones se coloquen una al lado de la otra */
+    padding: 20px;
+    gap: 20px; /* Espacio entre las secciones */
+}
+
+.content-section {
+    flex: 3; /* Ocupa 3 partes del espacio disponible */
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.content-section article {
+    margin-top: 20px;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.image-placeholder, .image-placeholder-sidebar {
+    background-color: #d1c4e9; /* Color similar al púrpura en tu imagen */
+    min-height: 150px; /* Altura mínima para que se vea */
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6a1b9a;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.text-block {
+    background-color: #e3f2fd; /* Color similar al azul claro */
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.content-section aside {
+    background-color: #fff9c4; /* Color similar al amarillo */
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 5px solid #ffeb3b;
+    border-radius: 5px;
+}
+
+.sidebar-section {
+    flex: 1; /* Ocupa 1 parte del espacio disponible */
+    background: #ffe0b2; /* Color similar al naranja */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-section nav {
+    background-color: #bbdefb; /* Color similar al azul de tu imagen */
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.sidebar-section nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-section nav ul li a {
+    text-decoration: none;
+    color: #1976d2;
+    display: block;
+    padding: 5px 0;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 20px;
+}
+ /* CSS ESPECÍFICO PARA LA SECCIÓN DE CONTACTO */
+        .contact-section {
+            padding: 30px;
+            background-color: #fce4ec; /* Fondo rosa suave para la sección de contacto */
+            border-radius: 12px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-section h2 {
+            color: #ad1457; /* Título color cereza */
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #f48fb1;
+        }
+
+        /* Estilos del Formulario */
+        .contact-form {
+            display: grid;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #5d4037; /* Color marrón suave */
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #f06292;
+            border-radius: 6px;
+            box-sizing: border-box; /* Asegura que padding no aumente el ancho */
+            font-size: 1em;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form-group button {
+            width: 100%;
+            padding: 15px;
+            background-color: #ec407a; /* Botón rosa vibrante */
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .form-group button:hover {
+            background-color: #d81b60;
+        }
+         /* Estilos específicos para la sección de Contraseñas y el Generador */
+        .generator-container {
+            background-color: #bbdefb; /* Azul claro, similar a la barra lateral */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .generator-box {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #90caf9;
+        }
+        
+        /* Campo de Contraseña Generada */
+        #generated-password {
+            width: calc(100% - 22px);
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 2px solid #29b6f6;
+            border-radius: 5px;
+            font-size: 1.2em;
+            text-align: center;
+            font-weight: bold;
+            background-color: #e1f5fe;
+        }
+
+        /* Controles de Longitud y Opciones */
+        .control-group {
+            margin-bottom: 15px;
+        }
+
+        .control-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #1565c0;
+        }
+
+        #length-display {
+            font-weight: bold;
+            color: #0d47a1;
+        }
+
+        input[type="range"] {
+            width: 100%;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4caf50; /* Botón verde */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #388e3c;
+        }
+           /* CSS ESPECÍFICO PARA LA SECCIÓN DE NOTICIAS */
+        .news-section {
+            padding: 30px;
+            background-color: #e3f2fd; /* Fondo azul claro para la sección */
+            border-radius: 12px;
+            margin: 20px auto;
+            max-width: 1200px;
+        }
+
+        .news-grid {
+            display: grid;
+            /* Diseño de tres columnas que se ajusta a una en móvil */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .news-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-left: 5px solid #039be5; /* Borde de color de noticia */
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .news-card h3 {
+            color: #1976d2; /* Título azul oscuro */
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+
+        .news-card p {
+            font-size: 0.95em;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .news-card a {
+            color: #039be5;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .news-date {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.85em;
+            color: #999;
+            border-top: 1px dashed #eee;
+            padding-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .news-grid {
+                grid-template-columns: 1fr; /* Una sola columna en dispositivos pequeños */
+            }
+        }
+        /* --- Estilos de Consejos (advice-section) --- */
+.advice-section {
+    background-color: #e8f5e9; /* Fondo similar al verde claro */
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.advice-grid {
+    display: grid;
+    /* Diseño responsivo: mínimo 250px de ancho por columna */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+}
+
+.advice-card {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.advice-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.advice-card h4 {
+    color: #2e7d32;
+    margin-top: 0;
+    border-bottom: 2px solid #a5d6a7;
+    padding-bottom: 5px;
+}
+/* Estilos para el contenedor del botón de volver */
+.back-button-container {
+    text-align: center; /* Centra el botón si es necesario */
+    margin-bottom: 20px;
+    margin-top: -10px; /* Un poco de margen negativo para acercarlo al título */
+}
+
+/* Estilos para el enlace que actúa como botón */
+.back-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #004d40; /* El color verde oscuro de tu encabezado */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border: 2px solid #004d40;
+}
+
+.back-button:hover {
+    background-color: #00897b; /* Un verde más claro al pasar el ratón */
+    color: #fff;
+}

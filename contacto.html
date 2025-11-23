@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Seguridad Informática</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <section id="contacto" class="contact-section">
+        <h2>✉️ ¿Tienes Preguntas o Sugerencias? Contáctanos</h2>
+        <div class="back-button-container">
+    <a href="index.html" class="back-button">← Volver a la Página Principal</a>
+</div>
+        
+        <div class="contact-info">
+            <p>Si tienes dudas sobre cómo proteger tus datos o quieres proponer un tema de seguridad, ¡escríbenos!</p>
+            <p>Responderemos a la brevedad posible.</p>
+        </div>
+
+        <form action="/submit-form" method="POST" class="contact-form">
+            
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje (Duda de Seguridad o Sugerencia):</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <button type="submit">Enviar Mensaje Seguro</button>
+            </div>
+
+        </form>
+    </section>
+    
+</body>
+</html>

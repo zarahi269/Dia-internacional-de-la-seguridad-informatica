@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contraseñas Fuertes</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="generator-container">
+        <h2>🔑 Generador de Contraseñas Seguras</h2>
+        <div class="back-button-container">
+    <a href="index.html" class="back-button">← Volver a la Página Principal</a>
+</div>
+        <p>Utiliza esta herramienta para crear contraseñas aleatorias, complejas y difíciles de descifrar. ¡Es el primer paso hacia la seguridad!</p>
+
+        <div class="generator-box">
+            <input type="text" id="generated-password" value="Generar Contraseña" readonly>
+            
+            <div class="control-group">
+                <label for="length">Longitud de la Contraseña: <span id="length-display">12</span></label>
+                <input type="range" id="length" min="8" max="24" value="12">
+            </div>
+
+            <div class="control-group">
+                <label>Incluir:</label>
+                <div>
+                    <input type="checkbox" id="uppercase" checked> 
+                    <label for="uppercase">Mayúsculas (ABC)</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="lowercase" checked> 
+                    <label for="lowercase">Minúsculas (abc)</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="numbers" checked> 
+                    <label for="numbers">Números (123)</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="symbols" checked> 
+                    <label for="symbols">Símbolos (!@#)</label>
+                </div>
+            </div>
+
+            <button id="generate-button">Generar Contraseña</button>
+        </div>
+
+        <h3>📚 Principios de Contraseñas Fuertes</h3>
+        <ul>
+            <li>*Longitud:* La longitud es más importante que la complejidad. Mínimo 12 caracteres.</li>
+            <li>*Aleatoriedad:* Debe ser completamente aleatoria, sin relación a datos personales.</li>
+            <li>*Única:* Nunca uses la misma clave para dos cuentas diferentes.</li>
+        </ul>
+    </div>
+</body>
+</html>
